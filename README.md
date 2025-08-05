@@ -13,12 +13,34 @@ This repository contains AI agent prompts and configurations for automated code 
 - Enforces TDD (Test-Driven Development)
 - Follows Clean Architecture principles
 - Implements Domain-Driven Design patterns
+- Uses Result Pattern for error handling
+- Requires 100% test coverage in Domain layer
+
+### 2. Frontend Development Agent (`/req_frontend`)
+- Specialized in Angular 19 with Fuse Admin Template
+- Smart/Dumb components pattern
+- NgRx for state management
+- Signals for local reactive state
+- ApexCharts for data visualization
+- Tailwind CSS for styling
+- Custom Cobalto theme integration
 
 ## Usage
 
 1. Copy the agent prompt file you need
 2. Use it as a Claude shortcut by prefixing with `/`
 3. The AI agent will be configured with all necessary context and rules
+
+## Project Context
+
+These agents are configured for the **Cobalto Digital AI** project, which is a document digitalization system with 7 processing stages:
+
+- **Stage 2**: Digitalization
+- **Stage 3**: OCR
+- **Stage 4**: Quality Control
+- **Stage 5**: AI Classification
+- **Stage 6**: SharePoint Integration
+- **Stage 7**: Reports (Main frontend module)
 
 ## Contributing
 
