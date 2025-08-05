@@ -25,6 +25,23 @@ This repository contains AI agent prompts and configurations for automated code 
 - Tailwind CSS for styling
 - Custom Cobalto theme integration
 
+### 3. Architecture Agent (`/req_architecture`)
+- Designs system architecture decisions
+- Validates Clean Architecture compliance
+- Guides system evolution (modular → orchestrated → microservices)
+- Ensures STAGE 4 remains parallel (monitoring, not filtering)
+- Defines architectural metrics and patterns
+
+### 4. Issue Resolver Agent (`/issue`)
+- **Fully automated GitHub issue resolution**
+- **MANDATORY**: Creates feature/fix branch automatically
+- Analyzes existing code and context
+- Reviews and applies backend/frontend guidelines
+- Implements solution with TDD (for backend)
+- Runs tests, linting, and build validation
+- **Creates PR automatically for code review**
+- Complete end-to-end automation
+
 ## Usage
 
 1. Copy the agent prompt file you need
